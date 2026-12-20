@@ -1,0 +1,11 @@
+produk,model,dipilih,mae_validasi,mae,rmse,wape
+Cookies,Random Forest,True,2.2903,3.4967,4.2220,22.5592
+Cookies,Seasonal Naive,False,2.8571,3.3571,4.0089,21.6590
+Keripik Singkong,Random Forest,False,6.4265,5.0117,6.5305,21.3264
+Keripik Singkong,Seasonal Naive,True,6.0714,6.9286,8.7464,29.4833
+Kopi Susu,Random Forest,True,4.1921,8.0194,10.5962,21.1434
+Kopi Susu,Seasonal Naive,False,6.8571,8.3571,11.9314,22.0339
+Roti Cokelat,Random Forest,True,6.2189,4.6495,5.4696,15.9153
+Roti Cokelat,Seasonal Naive,False,8.3571,7.9286,9.4981,27.1394
+Teh Lemon,Random Forest,False,4.8269,5.0322,5.9552,15.2820
+Teh Lemon,Seasonal Naive,True,4.7857,6.3571,7.3436,19.3059
