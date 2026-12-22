@@ -42,9 +42,6 @@ UMKM Insight mendemonstrasikan alur kerja sederhana: data penjualan harian dival
 
 Aplikasi berjalan lokal tanpa API key, akun, database, atau akses internet selain saat instalasi dependensi. Model dilatih saat dataset baru diproses; hasilnya di-cache sehingga pengubahan filter lebih cepat.
 
-## Screenshot aplikasi
-
-Tangkapan layar berikut diambil dari **aplikasi Streamlit yang benar-benar dijalankan di localhost**, menggunakan browser Chromium headless pada 20 Desember 2026. Semua angka menggunakan dataset bawaan yang **sintetis** (2.745 baris, 5 produk, 549 hari); bukan data UMKM nyata. Tidak ada mockup atau gambar AI.
 
 ### 1. Overview — dashboard analisis penjualan
 
